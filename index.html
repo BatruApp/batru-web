@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BatruApp — Smart Baseball Training & Performance</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #131c31;
+      --accent: #ef4444;
+      --accent-hover: #dc2626;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      padding: 28px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .logo span { color: var(--accent); }
+    .badge {
+      background: rgba(239, 68, 68, 0.15);
+      color: #fca5a5;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .hero {
+      padding: 80px 0 64px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      line-height: 1.15;
+      font-weight: 800;
+      margin-bottom: 20px;
+      letter-spacing: -1px;
+    }
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 640px;
+      margin: 0 auto 36px;
+    }
+    .cta-btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: background 0.2s;
+    }
+    .cta-btn:hover { background-color: var(--accent-hover); }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      padding: 40px 0 80px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: 32px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Batru<span>App</span></div>
+      <div class="badge">Early Access 2027</div>
+    </header>
+
+    <section class="hero">
+      <h1>Train Smarter. Hit Harder. Track Every Swing.</h1>
+      <p>BatruApp brings data-driven baseball training, personalized hitting routines, and real-time player progress tracking directly to athletes and coaches.</p>
+      <a href="mailto:Admin@batruapp.com" class="cta-btn">Get in Touch</a>
+    </section>
+
+    <section class="features">
+      <div class="card">
+        <h3>⚾ Personalized Drills</h3>
+        <p>Structured batting and fielding workouts tailored to player position, skill level, and seasonal goals.</p>
+      </div>
+      <div class="card">
+        <h3>📊 Performance Metrics</h3>
+        <p>Log session results, track consistency over time, and identify key areas for mechanical improvement.</p>
+      </div>
+      <div class="card">
+        <h3>🏆 Built for Players & Coaches</h3>
+        <p>Simple mobile-first tools designed to bridge daily practice with measurable on-field results.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2027 BatruApp. All rights reserved. · Contact: <a href="mailto:Admin@batruapp.com">Admin@batruapp.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
