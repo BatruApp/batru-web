@@ -3,13 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BatruApp — Smart Baseball Training & Performance</title>
+  <title>BatruApp — Youth Baseball Digital Passport & Arm Protection</title>
   <style>
     :root {
       --bg: #0b1120;
       --card: #131c31;
+      --card-highlight: #17233d;
       --accent: #ef4444;
       --accent-hover: #dc2626;
+      --gold: #f59e0b;
       --text: #f8fafc;
       --muted: #94a3b8;
     }
@@ -18,50 +20,55 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
     }
     .container {
-      max-width: 960px;
+      max-width: 1020px;
       margin: 0 auto;
       padding: 0 24px;
     }
     header {
-      padding: 28px 0;
+      padding: 26px 0;
       display: flex;
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid rgba(255,255,255,0.08);
     }
     .logo {
-      font-size: 1.5rem;
+      font-size: 1.55rem;
       font-weight: 800;
       letter-spacing: -0.5px;
     }
     .logo span { color: var(--accent); }
     .badge {
-      background: rgba(239, 68, 68, 0.15);
+      background: rgba(239, 68, 68, 0.14);
       color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.3);
       padding: 6px 14px;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 600;
+      letter-spacing: 0.2px;
     }
     .hero {
-      padding: 80px 0 64px;
+      padding: 76px 0 60px;
       text-align: center;
     }
     .hero h1 {
-      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-size: clamp(2.1rem, 4.6vw, 3.35rem);
       line-height: 1.15;
       font-weight: 800;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
       letter-spacing: -1px;
+      max-width: 880px;
+      margin-left: auto;
+      margin-right: auto;
     }
     .hero p {
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       color: var(--muted);
-      max-width: 640px;
-      margin: 0 auto 36px;
+      max-width: 760px;
+      margin: 0 auto 38px;
     }
     .cta-btn {
       display: inline-block;
@@ -69,31 +76,91 @@
       color: #fff;
       text-decoration: none;
       font-weight: 700;
-      padding: 14px 32px;
+      padding: 15px 34px;
       border-radius: 8px;
       font-size: 1rem;
-      transition: background 0.2s;
+      transition: background 0.2s, transform 0.15s;
     }
-    .cta-btn:hover { background-color: var(--accent-hover); }
-    .features {
+    .cta-btn:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+    .section-title {
+      text-align: center;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1.6px;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .section-heading {
+      text-align: center;
+      font-size: clamp(1.6rem, 3vw, 2.15rem);
+      font-weight: 800;
+      margin-bottom: 42px;
+      letter-spacing: -0.5px;
+    }
+    .pillars {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 24px;
-      padding: 40px 0 80px;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 22px;
+      padding: 16px 0 68px;
     }
     .card {
       background: var(--card);
-      border: 1px solid rgba(255,255,255,0.06);
-      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 14px;
       padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+    .card.featured {
+      background: var(--card-highlight);
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+    .pillar-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #fca5a5;
+      margin-bottom: 10px;
+    }
+    .card.featured .pillar-tag {
+      color: var(--gold);
     }
     .card h3 {
-      font-size: 1.2rem;
-      margin-bottom: 10px;
+      font-size: 1.22rem;
+      margin-bottom: 12px;
+      line-height: 1.3;
     }
     .card p {
       color: var(--muted);
-      font-size: 0.95rem;
+      font-size: 0.96rem;
+    }
+    .manifesto {
+      background: linear-gradient(180deg, rgba(239,68,68,0.08) 0%, rgba(19,28,49,0.9) 100%);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 48px 28px;
+      text-align: center;
+      margin-bottom: 72px;
+    }
+    .manifesto blockquote {
+      font-size: clamp(1.35rem, 2.8vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.35;
+      max-width: 740px;
+      margin: 0 auto 14px;
+      color: var(--text);
+    }
+    .manifesto .tagline {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.3px;
     }
     footer {
       border-top: 1px solid rgba(255,255,255,0.08);
@@ -113,28 +180,55 @@
   <div class="container">
     <header>
       <div class="logo">Batru<span>App</span></div>
-      <div class="badge">Early Access 2027</div>
+      <div class="badge">Offline-First Youth Baseball</div>
     </header>
 
     <section class="hero">
-      <h1>Train Smarter. Hit Harder. Track Every Swing.</h1>
-      <p>BatruApp brings data-driven baseball training, personalized hitting routines, and real-time player progress tracking directly to athletes and coaches.</p>
-      <a href="mailto:Admin@batruapp.com" class="cta-btn">Get in Touch</a>
+      <h1>Your Child’s Future and History in Youth Baseball Deserve More Than a Paper Scoresheet.</h1>
+      <p>The Offline-First platform built in compliance with Criollitos de Venezuela regulations to protect your child’s arm, certify their athletic record, and open doors to international showcases — without giving up a single dollar of their future signing bonus.</p>
+      <a href="mailto:Admin@https://batruapp.com" class="cta-btn">Contact Us</a>
     </section>
 
-    <section class="features">
-      <div class="card">
-        <h3>⚾ Personalized Drills</h3>
-        <p>Structured batting and fielding workouts tailored to player position, skill level, and seasonal goals.</p>
+    <section>
+      <div class="section-title">Why BatruApp Is Unique</div>
+      <h2 class="section-heading">5 Pillars Built for Youth Baseball Families &amp; Leagues</h2>
+
+      <div class="pillars">
+        <div class="card">
+          <div class="pillar-tag">Pillar 01 · Community Impact</div>
+          <h3>⚾ Give Back to the Game Program</h3>
+          <p>Allocates 10% of platform revenue directly to youth teams and leagues to support the training and development of young prospects.</p>
+        </div>
+
+        <div class="card">
+          <div class="pillar-tag">Pillar 02 · Player Safety</div>
+          <h3>🛡️ Pitcher Arm Health &amp; Catcher Workload Control</h3>
+          <p>Real-time automated pitch counting for pitchers and workload tracking for catchers, protecting the athlete’s physical health and ensuring strict rule compliance.</p>
+        </div>
+
+        <div class="card">
+          <div class="pillar-tag">Pillar 03 · Verified Record</div>
+          <h3>📘 Digital Prospect Passport</h3>
+          <p>Every at-bat and every inning pitched builds an official, verifiable athletic history ready to share with high school, college, and professional baseball scouts.</p>
+        </div>
+
+        <div class="card">
+          <div class="pillar-tag">Pillar 04 · Global Exposure</div>
+          <h3>🌎 Top 20 Elite Prospect Program</h3>
+          <p>Proven on-field performance earns a roster spot on the Batru Travel Team, with 80% of expenses covered to showcase at elite events in Florida (USA), the Dominican Republic, Mexico, Korea, Japan, and other key stages.</p>
+        </div>
+
+        <div class="card featured">
+          <div class="pillar-tag">Pillar 05 · Family Ownership</div>
+          <h3>🏆 100% of the Future Belongs to the Family</h3>
+          <p>Unlike private academies that retain large percentages of future signing bonuses, Batru is transparently funded by parent subscriptions. The talent and the future belong entirely to the player.</p>
+        </div>
       </div>
-      <div class="card">
-        <h3>📊 Performance Metrics</h3>
-        <p>Log session results, track consistency over time, and identify key areas for mechanical improvement.</p>
-      </div>
-      <div class="card">
-        <h3>🏆 Built for Players & Coaches</h3>
-        <p>Simple mobile-first tools designed to bridge daily practice with measurable on-field results.</p>
-      </div>
+    </section>
+
+    <section class="manifesto">
+      <blockquote>“Batru arrived to support youth baseball, leave a mark, and make history.”</blockquote>
+      <div class="tagline">That is Batru.</div>
     </section>
 
     <footer>
